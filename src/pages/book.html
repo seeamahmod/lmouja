@@ -3,7 +3,7 @@
   <div class="container">
     <nav class="crumbs" aria-label="Breadcrumb" data-reveal><a href="/">Home</a><span aria-hidden="true">/</span><span>Book</span></nav>
     <div class="phero__grid">
-      <h1 class="display phero__title" id="page-title" data-split>Let's find <em class="italic accent">your wave.</em></h1>
+      <h1 class="display phero__title" id="page-title" data-split>Let's find <span class="accent">your wave.</span></h1>
       <p class="lead phero__side" data-reveal style="--d:300ms">Tell us when you are coming and what you would like to surf. We reply within a few hours with availability, usually faster on WhatsApp.</p>
     </div>
   </div>
@@ -53,3 +53,17 @@
     </aside>
   </div>
 </section>
+
+<div class="toast" id="book-toast" role="status" aria-live="polite" hidden>
+  <span class="toast__icon">{{icon check}}</span>
+  <div class="toast__body">
+    <p class="toast__title">Request ready, <span data-toast-name>surfer</span>!</p>
+    <p class="small toast__text">Your email app is opening with your <b data-toast-plan>booking</b> filled in. Hit send there and we will reply within a few hours.</p>
+    <div class="toast__actions">
+      <a class="toast__link" href="https://wa.me/212528200418" target="_blank" rel="noopener noreferrer" data-toast-wa>{{icon whatsapp}}Send on WhatsApp instead</a>
+      <button class="toast__link" type="button" data-toast-copy>Copy details</button>
+    </div>
+  </div>
+  <button class="toast__close" type="button" aria-label="Dismiss" data-toast-close>{{icon xmark}}</button>
+  <span class="toast__timer" aria-hidden="true"></span>
+</div>

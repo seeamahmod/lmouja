@@ -278,10 +278,42 @@
       ];
       const subject = `Booking request: ${planEl ? planEl.dataset.label : 'Lesson'}`;
       const href = `mailto:hello@lmouja.ma?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
+      const text = `${subject}\n\n${lines.join('\n')}`.trim();
       const status = $('#book-status');
-      if (status) status.textContent = 'Opening your email app with the request filled in…';
-      window.location.href = href;
+      if (status) { status.textContent = 'Request ready. Your email app is opening with everything filled in.'; status.classList.add('status-ok'); }
+      const submit = form.querySelector('button[type="submit"]');
+      if (submit) {
+        submit.classList.add('is-sent');
+        $$('.btn__label span', submit).forEach((s) => { s.textContent = 'Request ready'; });
+        const dotUse = $('.btn__dot use', submit);
+        if (dotUse) dotUse.setAttribute('href', dotUse.getAttribute('href').replace(/#.*/, '#check'));
+      }
+      showToast({ name: String(d.get('name') || '').trim().split(/\s+/)[0], plan: planEl ? planEl.dataset.label : 'booking', text });
+      setTimeout(() => { window.location.href = href; }, 450);
     });
+  }
+
+  /* ---------- Toast ---------- */
+  function showToast({ name, plan, text }) {
+    const toast = $('#book-toast');
+    if (!toast) return;
+    const n = $('[data-toast-name]', toast); if (n) n.textContent = name || 'surfer';
+    const p = $('[data-toast-plan]', toast); if (p) p.textContent = plan;
+    const wa = $('[data-toast-wa]', toast); if (wa) wa.href = `https://wa.me/212528200418?text=${encodeURIComponent(text)}`;
+    const copy = $('[data-toast-copy]', toast);
+    if (copy) copy.onclick = async () => {
+      try { await navigator.clipboard.writeText(text); copy.textContent = 'Copied'; }
+      catch { copy.textContent = 'Copy failed'; }
+    };
+    clearTimeout(toast._t);
+    toast.hidden = false;
+    toast.classList.remove('is-shown');
+    void toast.offsetWidth;
+    toast.classList.add('is-shown');
+    const hide = () => { toast.classList.remove('is-shown'); toast._t = setTimeout(() => { toast.hidden = true; }, 700); };
+    const close = $('[data-toast-close]', toast); if (close) close.onclick = hide;
+    const timer = $('.toast__timer', toast);
+    if (timer) timer.onanimationend = hide;
   }
 
   /* ---------- Year ---------- */
