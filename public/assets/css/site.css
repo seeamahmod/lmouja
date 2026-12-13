@@ -517,3 +517,9 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
   .mask-reveal { clip-path: none !important; }
   .curtain { display: none; }
 }
+
+/* Custom select */
+.select { position: relative; display: block; }
+.field .select select { appearance: none; -webkit-appearance: none; padding-right: 52px; cursor: pointer; }
+.select .icon { position: absolute; right: 18px; top: 50%; width: 18px; height: 18px; margin-top: -9px; pointer-events: none; color: var(--ink); transition: transform .4s var(--ease); }
+.select:focus-within .icon { transform: rotate(180deg); color: var(--ocean); }
