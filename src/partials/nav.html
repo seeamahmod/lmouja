@@ -1,0 +1,34 @@
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="logo" href="/" aria-label="Lmouja home">lmouja<span>.</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="/lessons" data-nav="lessons">Lessons</a>
+      <a href="/surf-camp" data-nav="surf-camp">Surf camp</a>
+      <a href="/coaches" data-nav="coaches">Coaches</a>
+      <a href="/packages" data-nav="packages">Packages</a>
+      <a href="/surf-report" data-nav="surf-report">Surf report</a>
+    </nav>
+    {{btn /book|Book a lesson|nav__cta}}
+    <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">{{icon menu}}</button>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__top">
+    <a class="logo" href="/" aria-label="Lmouja home">lmouja<span>.</span></a>
+    <button class="menu__close" type="button" aria-label="Close menu">{{icon xmark}}</button>
+  </div>
+  <nav aria-label="Mobile">
+    <ul class="menu__links">
+      <li><a href="/"><span>Home</span></a></li>
+      <li><a href="/lessons"><span>Lessons</span></a></li>
+      <li><a href="/surf-camp"><span>Surf camp</span></a></li>
+      <li><a href="/coaches"><span>Coaches</span></a></li>
+      <li><a href="/packages"><span>Packages</span></a></li>
+      <li><a href="/surf-report"><span>Surf report</span></a></li>
+    </ul>
+  </nav>
+  <div class="menu__foot">
+    {{btn /book|Book a lesson|btn--white btn--block}}
+    <a href="mailto:hello@lmouja.ma">hello@lmouja.ma</a>
+  </div>
+</div>

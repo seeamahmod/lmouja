@@ -1,0 +1,176 @@
+<!--meta {"title":"Lmouja — Surf school & surf camp in Taghazout, Morocco","desc":"Surf school and surf camp in Taghazout, Morocco. Small groups, patient coaches, nine breaks within fifteen minutes of the house.","active":"home"} -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero__stack">
+    <p class="eyebrow eyebrow--muted" data-reveal>[ Taghazout, Morocco · Since 2014 ]</p>
+    <h1 class="display hero__title" id="hero-title" data-split>
+      <span class="hero__row">Read the <span class="pill-photo pill-photo--a pop" aria-hidden="true">{{img hero-wave|Surfer kneeling on a board on a small wave|220px|eager|data-parallax="0.9"}}</span> <em class="italic accent">sea.</em></span>
+      <span class="hero__row">Ride <span class="pill-photo pill-photo--b pop" aria-hidden="true">{{img hero-surfer|Surfer carrying a board over his head on the beach|180px|eager|data-parallax="1.1"}}</span> the swell.</span>
+    </h1>
+    <p class="lead hero__sub" data-reveal style="--d:450ms">Surf school and surf camp in Taghazout, Morocco. Small groups, patient coaches, nine breaks within fifteen minutes of the house.</p>
+    <div class="btn-row" data-reveal style="--d:550ms">
+      {{btn /book|Book your first lesson}}
+      {{btn /packages|See packages|btn--light}}
+    </div>
+    <div class="hero-card" data-scale="hero" data-reveal style="--d:650ms">
+      {{img hero-card|Surfer carving a turn on a blue Atlantic wave at Anchor Point|(min-width: 1366px) 1320px, 100vw|eager|class="hero-card__img" data-parallax="0.85"}}
+      <div class="hero-card__tags">
+        <span class="tag">Anchor Point</span>
+        <span class="tag">Right hand point break</span>
+        <span class="tag">Best Oct to Mar</span>
+      </div>
+      <a class="swell" href="/surf-report" data-parallax="1.2" aria-label="Today's swell: 1.6 metres, clean. Open the surf report">
+        <span class="swell__top"><span class="small muted">Today's swell · 07:40</span><span class="live">Live</span></span>
+        <span class="swell__reading"><span class="swell__value">1.6 m</span><span class="small muted">clean, waist to chest</span></span>
+        <span class="chip-row"><span class="chip chip--outline">12 s period</span><span class="chip chip--outline">Offshore NE 8 kn</span><span class="chip chip--outline">Tide rising</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-label="Surf spots near the house">
+  <div class="marquee__track">
+    <div class="marquee__group"><span class="marquee__item">Anchor Point</span><i class="marquee__sep"></i><span class="marquee__item">Killer Point</span><i class="marquee__sep"></i><span class="marquee__item">Banana Beach</span><i class="marquee__sep"></i><span class="marquee__item">Hash Point</span><i class="marquee__sep"></i><span class="marquee__item">Devil’s Rock</span><i class="marquee__sep"></i><span class="marquee__item">Crocodile Beach</span><i class="marquee__sep"></i><span class="marquee__item">Mysteries</span><i class="marquee__sep"></i></div>
+    <div class="marquee__group" aria-hidden="true"><span class="marquee__item">Anchor Point</span><i class="marquee__sep"></i><span class="marquee__item">Killer Point</span><i class="marquee__sep"></i><span class="marquee__item">Banana Beach</span><i class="marquee__sep"></i><span class="marquee__item">Hash Point</span><i class="marquee__sep"></i><span class="marquee__item">Devil’s Rock</span><i class="marquee__sep"></i><span class="marquee__item">Crocodile Beach</span><i class="marquee__sep"></i><span class="marquee__item">Mysteries</span><i class="marquee__sep"></i></div>
+  </div>
+</div>
+
+<section class="section" aria-labelledby="school-title">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(01) The school</p>
+        <h2 class="h2" id="school-title" data-split>Twelve winters on one<br> stretch of coast.</h2>
+      </div>
+      <p class="lead sec-head__aside" data-reveal>Founded by two local lifeguards, Lmouja teaches the Atlantic the way it is read here: tide first, board second.</p>
+    </div>
+    <div class="stats" data-stagger>
+      <div class="stat"><p class="small muted">01</p><div><p class="stat__value" data-count="4,800">4,800</p><p class="muted">surfers taught since 2014</p></div></div>
+      <div class="stat stat--ocean"><p class="small muted">02</p><div><p class="stat__value" data-count="9">9</p><p class="muted">breaks within 15 minutes</p></div></div>
+      <div class="stat"><p class="small muted">03</p><div><p class="stat__value">1:4</p><p class="muted">coach to student ratio</p></div></div>
+      <div class="stat"><p class="small muted">04</p><div><p class="stat__value" data-count="4.9">4.9</p><p class="muted">average from 1,260 reviews</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--flush-top" aria-labelledby="lessons-title">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(02) Lessons</p>
+        <h2 class="h2" id="lessons-title" data-split>Pick your level.<br> We pick the wave.</h2>
+      </div>
+      <div class="seg" data-filter-group="course-grid" role="group" aria-label="Filter lessons by level" data-reveal>
+        <span class="seg__pill" aria-hidden="true"></span>
+        <button class="seg__btn" type="button" aria-pressed="true" data-filter="all">All levels</button>
+        <button class="seg__btn" type="button" aria-pressed="false" data-filter="beginner">Beginner</button>
+        <button class="seg__btn" type="button" aria-pressed="false" data-filter="intermediate">Intermediate</button>
+        <button class="seg__btn" type="button" aria-pressed="false" data-filter="advanced">Advanced</button>
+      </div>
+    </div>
+    {{> courses}}
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="why-title">
+  <div class="container why">
+    <div class="why__media mask-reveal">
+      {{img why-coach|Coach pushing a smiling student into a wave at Banana Beach|(min-width: 1024px) 600px, 100vw||data-parallax="0.8"}}
+      <p class="why__caption">Salma at Banana Beach, 08:10</p>
+    </div>
+    <div class="why__content">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(03) Why Lmouja</p>
+        <h2 class="h2" id="why-title" data-split>Taught by people who grew up on this point.</h2>
+      </div>
+      <div class="features" data-stagger>
+        <div class="feature"><p class="feature__num">01</p><h3 class="feature__title">Tide before board</h3><p class="muted">Every session starts with ten minutes on the sand reading sets, rips and tide.</p></div>
+        <div class="feature"><p class="feature__num">02</p><h3 class="feature__title">Four students, one coach</h3><p class="muted">Small groups so every wave you catch gets a word of feedback.</p></div>
+        <div class="feature"><p class="feature__num">03</p><h3 class="feature__title">Nine breaks nearby</h3><p class="muted">We drive to whichever spot is cleanest that morning, not the closest.</p></div>
+        <div class="feature"><p class="feature__num">04</p><h3 class="feature__title">Boards for each stage</h3><p class="muted">Soft tops, mid lengths and fish, swapped as soon as you are ready.</p></div>
+        <div class="feature"><p class="feature__num">05</p><h3 class="feature__title">Video every Thursday</h3><p class="muted">Your waves filmed from the cliff and reviewed over mint tea.</p></div>
+        <div class="feature"><p class="feature__num">06</p><h3 class="feature__title">Lifeguard certified</h3><p class="muted">All coaches hold ISA and Moroccan lifeguard certificates.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="camp-title">
+  <div class="container">
+    <div class="sec-head" data-track>
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(04) Surf camp</p>
+        <h2 class="h2" id="camp-title" data-split>Sea, sleep, tagine.<br> Repeat for seven days.</h2>
+      </div>
+      <div class="track-ctrl" data-reveal>
+        <p class="small muted" data-count-label aria-live="polite">01 / 04</p>
+        <button class="dot-btn dot-btn--lg dot-btn--outline" type="button" data-prev aria-label="Previous moment">{{icon arrow-left}}</button>
+        <button class="dot-btn dot-btn--lg" type="button" data-next aria-label="Next moment">{{icon arrow-right}}</button>
+      </div>
+    </div>
+    {{> daytrack}}
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="coaches-title">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(05) Coaches</p>
+        <h2 class="h2" id="coaches-title" data-split>Three coaches.<br> One rule: you stand up.</h2>
+      </div>
+      <p class="lead sec-head__aside" data-reveal>Locals, lifeguards and patient teachers. Ask Youssef about the 2014 swell.</p>
+    </div>
+    {{> coachcards}}
+  </div>
+</section>
+
+<section class="section" aria-labelledby="packages-title">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(06) Packages</p>
+        <h2 class="h2" id="packages-title" data-split>Seven days. Every<br> wave counted.</h2>
+      </div>
+      <div class="seg" data-price-toggle="plans" role="group" aria-label="Pricing type" data-reveal>
+        <span class="seg__pill" aria-hidden="true"></span>
+        <button class="seg__btn" type="button" aria-pressed="false" data-mode="lessons">Lessons only</button>
+        <button class="seg__btn" type="button" aria-pressed="true" data-mode="stay">Surf + stay</button>
+      </div>
+    </div>
+    {{> plans}}
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="reviews-title">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(07) Reviews</p>
+        <h2 class="h2" id="reviews-title" data-split>“I stood up on day two.<br> I cried a little.”</h2>
+      </div>
+      <div class="score" data-reveal>
+        <p class="score__value" data-count="4.9">4.9</p>
+        <div><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><p class="small muted">1,260 reviews on Google</p></div>
+      </div>
+    </div>
+    <div class="grid-3" data-stagger>
+      <article class="review"><div class="review__text"><p class="review__quote">Booked one lesson, stayed nine days.</p><p class="muted">Salma read my fear before I did. By Friday I was catching green waves at Crocodile Beach on my own.</p></div><div class="author"><span class="mono" aria-hidden="true">HL</span><p class="author__meta"><b>Hanna Lindqvist</b><span class="small muted">Stockholm · Ocean double, Oct 2026</span></p></div></article>
+      <article class="review"><div class="review__text"><p class="review__quote">The video Thursdays are gold.</p><p class="muted">Ilyas showed me one thing about my back foot and my turns changed in a single session.</p></div><div class="author"><span class="mono" aria-hidden="true">TR</span><p class="author__meta"><b>Tomás Rivera</b><span class="small muted">Lisbon · Point Week, Nov 2026</span></p></div></article>
+      <article class="review"><div class="review__text"><p class="review__quote">Best tagine of my life, honestly.</p><p class="muted">Great coaching, but Fatima’s Thursday lunch is the reason I am booking again in March.</p></div><div class="author"><span class="mono" aria-hidden="true">AO</span><p class="author__meta"><b>Amara Okafor</b><span class="small muted">Lagos · Shared room, Sep 2026</span></p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="sec-head sec-head--center">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(08) FAQ</p>
+        <h2 class="h2" id="faq-title" data-split>Surfing in Morocco,<br> answered.</h2>
+      </div>
+    </div>
+    {{> faq}}
+  </div>
+</section>
+
+{{> cta}}

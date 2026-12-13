@@ -1,0 +1,13 @@
+{
+  "name": "lmouja",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lmouja — surf school and surf camp website, Taghazout, Morocco",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && node serve.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

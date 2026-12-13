@@ -1,0 +1,82 @@
+<!--meta {"title":"Surf lessons in Taghazout — Lmouja","desc":"Beginner, intermediate and advanced surf lessons in Taghazout, Morocco. Small groups of four, boards and wetsuits included, from €45.","active":"lessons"} -->
+<section class="phero" aria-labelledby="page-title">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb" data-reveal><a href="/">Home</a><span aria-hidden="true">/</span><span>Lessons</span></nav>
+    <div class="phero__grid">
+      <h1 class="display phero__title" id="page-title" data-split>Pick your level. <em class="italic accent">We pick the wave.</em></h1>
+      <div class="phero__side" data-reveal style="--d:300ms">
+        <p class="lead">Every lesson starts on the sand and ends with feedback on each wave you caught. Groups of four, boards and wetsuits included, pick up anywhere in the village.</p>
+        {{btn /book|Book a lesson}}
+      </div>
+    </div>
+    <div class="banner mask-reveal">{{img lesson-first-waves|Coach and young surfer laughing in the whitewater|(min-width: 1366px) 1320px, 100vw|eager|data-parallax="0.85"}}</div>
+  </div>
+</section>
+
+<section class="section section--flush-top" aria-labelledby="courses-title">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(01) Courses</p>
+        <h2 class="h2" id="courses-title" data-split>Three courses, one progression.</h2>
+      </div>
+      <div class="seg" data-filter-group="course-grid" role="group" aria-label="Filter lessons by level" data-reveal>
+        <span class="seg__pill" aria-hidden="true"></span>
+        <button class="seg__btn" type="button" aria-pressed="true" data-filter="all">All levels</button>
+        <button class="seg__btn" type="button" aria-pressed="false" data-filter="beginner">Beginner</button>
+        <button class="seg__btn" type="button" aria-pressed="false" data-filter="intermediate">Intermediate</button>
+        <button class="seg__btn" type="button" aria-pressed="false" data-filter="advanced">Advanced</button>
+      </div>
+    </div>
+    {{> courses}}
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="session-title">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(02) How a session runs</p>
+        <h2 class="h2" id="session-title" data-split>Tide first, board second.</h2>
+      </div>
+      <p class="lead sec-head__aside" data-reveal>The same four beats every time, so you always know what comes next and can focus on the wave in front of you.</p>
+    </div>
+    <ol class="steps" data-stagger>
+      <li class="step"><span class="step__icon">{{icon map-pin}}</span><h3 class="feature__title">Pick up and spot check</h3><p class="muted">We collect you in the village and drive to whichever break is cleanest that hour.</p><p class="small accent step__time">10 minutes</p></li>
+      <li class="step"><span class="step__icon">{{icon water-wave}}</span><h3 class="feature__title">Read the sea</h3><p class="muted">On the sand: sets, rips, tide and where the peak is breaking today.</p><p class="small accent step__time">10 minutes</p></li>
+      <li class="step"><span class="step__icon">{{icon clock}}</span><h3 class="feature__title">In the water</h3><p class="muted">Coach in the water with you, one word of feedback after every wave.</p><p class="small accent step__time">90 to 120 minutes</p></li>
+      <li class="step"><span class="step__icon">{{icon check}}</span><h3 class="feature__title">Debrief</h3><p class="muted">Two things that worked, one thing to try next time. Mint tea optional but likely.</p><p class="small accent step__time">10 minutes</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="included-title">
+  <div class="container split-2">
+    <div class="split-2__media mask-reveal">{{img lesson-green-water|Intermediate surfer trimming along a green wave|(min-width: 1024px) 640px, 100vw||data-parallax="0.85"}}</div>
+    <div class="split-2__body">
+      <p class="eyebrow" data-reveal>(03) Included</p>
+      <h2 class="h2" id="included-title" data-split>Just bring a swimsuit.</h2>
+      <p class="lead" data-reveal>Everything else is in the van: soft tops and hard boards sized to you, 4/3 and 3/2 wetsuits, rash vests, reef-safe sunscreen and water.</p>
+      <ul class="ticks" data-stagger>
+        <li>{{icon check}}Board and wetsuit, swapped as you progress</li>
+        <li>{{icon check}}Transport to the day's best break</li>
+        <li>{{icon check}}ISA and lifeguard certified coach</li>
+        <li>{{icon check}}Short video clip from Green Water upwards</li>
+      </ul>
+      <div data-reveal>{{btn /packages|Compare packages|btn--light}}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--flush-top" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="sec-head sec-head--center">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(04) FAQ</p>
+        <h2 class="h2" id="faq-title" data-split>Before your first paddle.</h2>
+      </div>
+    </div>
+    {{> faq}}
+  </div>
+</section>
+{{> cta}}

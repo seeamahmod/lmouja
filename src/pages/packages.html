@@ -1,0 +1,76 @@
+<!--meta {"title":"Surf packages & prices — Lmouja Taghazout","desc":"Surf + stay packages and lessons-only prices at Lmouja, Taghazout. Shared rooms from €490 a week, ocean doubles, private coaching.","active":"packages"} -->
+<section class="phero" aria-labelledby="page-title">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb" data-reveal><a href="/">Home</a><span aria-hidden="true">/</span><span>Packages</span></nav>
+    <div class="phero__grid">
+      <h1 class="display phero__title" id="page-title" data-split>Seven days. <em class="italic accent">Every wave counted.</em></h1>
+      <div class="phero__side" data-reveal style="--d:300ms">
+        <p class="lead">Clear prices, no surprises. Every package includes boards, wetsuits, transport to the day's best break and a coach in the water with you.</p>
+        <div class="seg" data-price-toggle="plans" role="group" aria-label="Pricing type">
+          <span class="seg__pill" aria-hidden="true"></span>
+          <button class="seg__btn" type="button" aria-pressed="false" data-mode="lessons">Lessons only</button>
+          <button class="seg__btn" type="button" aria-pressed="true" data-mode="stay">Surf + stay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--flush-top" aria-label="Plans">
+  <div class="container">
+    {{> plans}}
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="compare-title">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(01) Compare</p>
+        <h2 class="h2" id="compare-title" data-split>What is in each week.</h2>
+      </div>
+      <p class="lead sec-head__aside" data-reveal>Prices are per person for seven nights with Surf + stay. Single lessons start at €45.</p>
+    </div>
+    <div class="table-wrap" data-reveal>
+      <table class="table">
+        <thead><tr><th scope="col">Included</th><th scope="col">Shared room</th><th scope="col" class="hl">Ocean double</th><th scope="col">Private coaching</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Surf lessons</th><td>5</td><td class="hl">10</td><td>10 private</td></tr>
+          <tr><th scope="row">Board and wetsuit</th><td>{{icon check}}</td><td class="hl">{{icon check}}</td><td>{{icon check}}</td></tr>
+          <tr><th scope="row">Meals</th><td>Breakfast and dinner</td><td class="hl">All meals</td><td>All meals</td></tr>
+          <tr><th scope="row">Video review</th><td><span class="na">—</span></td><td class="hl">2 sessions</td><td>Daily</td></tr>
+          <tr><th scope="row">Rooftop yoga</th><td><span class="na">—</span></td><td class="hl">{{icon check}}</td><td>{{icon check}}</td></tr>
+          <tr><th scope="row">Point Week access</th><td><span class="na">—</span></td><td class="hl"><span class="na">—</span></td><td>{{icon check}}</td></tr>
+          <tr><th scope="row">Room</th><td>4 to 6 beds</td><td class="hl">Double, balcony</td><td>Sea view suite</td></tr>
+          <tr><th scope="row">Airport pick up</th><td>{{icon check}}</td><td class="hl">{{icon check}}</td><td>{{icon check}}</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="single-title">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(02) Single lessons</p>
+        <h2 class="h2" id="single-title" data-split>Just here for a session?</h2>
+      </div>
+      {{btn /lessons|All lessons|btn--light}}
+    </div>
+    {{> courses}}
+  </div>
+</section>
+
+<section class="section section--flush-top" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="sec-head sec-head--center">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(03) FAQ</p>
+        <h2 class="h2" id="faq-title" data-split>Booking questions.</h2>
+      </div>
+    </div>
+    {{> faq}}
+  </div>
+</section>
+{{> cta}}

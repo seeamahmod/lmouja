@@ -1,0 +1,55 @@
+<!--meta {"title":"Book a lesson or surf week — Lmouja Taghazout","desc":"Request a surf lesson or a week at the Lmouja Surf House in Taghazout. We reply within a few hours with availability.","active":"book"} -->
+<section class="phero" aria-labelledby="page-title">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb" data-reveal><a href="/">Home</a><span aria-hidden="true">/</span><span>Book</span></nav>
+    <div class="phero__grid">
+      <h1 class="display phero__title" id="page-title" data-split>Let's find <em class="italic accent">your wave.</em></h1>
+      <p class="lead phero__side" data-reveal style="--d:300ms">Tell us when you are coming and what you would like to surf. We reply within a few hours with availability, usually faster on WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--flush-top" aria-label="Booking request">
+  <div class="container book">
+    <form class="form" id="book-form" novalidate data-reveal>
+      <fieldset class="field">
+        <legend>What would you like to book?</legend>
+        <div class="options">
+          <label class="option"><input type="radio" name="plan" value="first-waves" data-label="First Waves lesson" checked><span><b>First Waves</b><span class="small muted">Beginner · from €45</span></span></label>
+          <label class="option"><input type="radio" name="plan" value="green-water" data-label="Green Water lesson"><span><b>Green Water</b><span class="small muted">Intermediate · from €55</span></span></label>
+          <label class="option"><input type="radio" name="plan" value="point-week" data-label="Point Week"><span><b>Point Week</b><span class="small muted">Advanced · from €390</span></span></label>
+          <label class="option"><input type="radio" name="plan" value="shared-room" data-label="Shared room week"><span><b>Shared room</b><span class="small muted">Surf + stay · €490</span></span></label>
+          <label class="option"><input type="radio" name="plan" value="ocean-double" data-label="Ocean double week"><span><b>Ocean double</b><span class="small muted">Surf + stay · €690</span></span></label>
+          <label class="option"><input type="radio" name="plan" value="private" data-label="Private coaching week"><span><b>Private coaching</b><span class="small muted">Surf + stay · €1,240</span></span></label>
+        </div>
+      </fieldset>
+      <div class="field-row">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required maxlength="80"></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="120"></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="f-arrival">Arrival date</label><input id="f-arrival" name="arrival" type="date" required></div>
+        <div class="field"><label for="f-nights">Nights or sessions</label><input id="f-nights" name="nights" type="number" min="1" max="60" value="7" required></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="f-people">Surfers</label><input id="f-people" name="people" type="number" min="1" max="12" value="1" required></div>
+        <div class="field"><label for="f-level">Level</label><select id="f-level" name="level"><option>Never surfed</option><option>Stood up a few times</option><option>Catching green waves</option><option>Turning on the face</option></select></div>
+      </div>
+      <div class="field"><label for="f-notes">Anything else?</label><textarea id="f-notes" name="notes" maxlength="1000" placeholder="Room preferences, dietary needs, flight times…"></textarea></div>
+      <div class="btn-row" style="justify-content:flex-start">
+        <button class="btn" type="submit"><span class="btn__label"><span>Send request</span><span aria-hidden="true">Send request</span></span><span class="btn__dot">{{icon arrow-up-right}}</span></button>
+      </div>
+      <p class="small muted" id="book-status" aria-live="polite">Sending opens your email app with the details filled in. Nothing is stored on this site.</p>
+    </form>
+    <aside class="aside-card" data-reveal style="--d:150ms">
+      <p class="eyebrow eyebrow--light">Prefer to talk?</p>
+      <h2 class="h3">We are on the beach, but we check our phones.</h2>
+      <a class="contact-line" href="https://wa.me/212528200418" target="_blank" rel="noopener noreferrer">{{icon whatsapp}}WhatsApp +212 528 200 418</a>
+      <a class="contact-line" href="mailto:hello@lmouja.ma">{{icon arrow-up-right}}hello@lmouja.ma</a>
+      <a class="contact-line" href="tel:+212528200418">{{icon clock}}Call 08:00 to 20:00</a>
+      <p class="contact-line footer__mist">{{icon map-pin}}Rue Anza 14, Taghazout 80022</p>
+      <div class="divider" style="background:rgba(255,255,255,.16)"></div>
+      <p class="small footer__mist">Free cancellation up to 14 days before arrival. A 20% deposit secures your room.</p>
+    </aside>
+  </div>
+</section>

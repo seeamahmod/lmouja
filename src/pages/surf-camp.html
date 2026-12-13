@@ -1,0 +1,84 @@
+<!--meta {"title":"Surf camp in Taghazout — Lmouja Surf House","desc":"Seven days of surf, sleep and tagine at the Lmouja Surf House in Taghazout, Morocco. Lessons, meals, rooftop yoga and airport pick up included.","active":"surf-camp"} -->
+<section class="phero" aria-labelledby="page-title">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb" data-reveal><a href="/">Home</a><span aria-hidden="true">/</span><span>Surf camp</span></nav>
+    <div class="phero__grid">
+      <h1 class="display phero__title" id="page-title" data-split>Sea, sleep, tagine. <em class="italic accent">Repeat.</em></h1>
+      <div class="phero__side" data-reveal style="--d:300ms">
+        <p class="lead">A blue door on Rue Anza, eleven rooms, a rooftop over the bay and a kitchen that never stops. Seven nights, Saturday to Saturday, all year.</p>
+        {{btn /book?plan=ocean-double|Book a week}}
+      </div>
+    </div>
+    <div class="banner mask-reveal">{{img day-tagine|Guests sharing tagine on the house terrace|(min-width: 1366px) 1320px, 100vw|eager|data-parallax="0.85"}}</div>
+  </div>
+</section>
+
+<section class="section section--flush-top" aria-labelledby="day-title">
+  <div class="container">
+    <div class="sec-head" data-track>
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(01) A day at the house</p>
+        <h2 class="h2" id="day-title" data-split>From rooftop to sunset session.</h2>
+      </div>
+      <div class="track-ctrl" data-reveal>
+        <p class="small muted" data-count-label aria-live="polite">01 / 04</p>
+        <button class="dot-btn dot-btn--lg dot-btn--outline" type="button" data-prev aria-label="Previous moment">{{icon arrow-left}}</button>
+        <button class="dot-btn dot-btn--lg" type="button" data-next aria-label="Next moment">{{icon arrow-right}}</button>
+      </div>
+    </div>
+    {{> daytrack}}
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="house-title">
+  <div class="container split-2">
+    <div class="split-2__body">
+      <p class="eyebrow" data-reveal>(02) The house</p>
+      <h2 class="h2" id="house-title" data-split>Two minutes from Anchor Point.</h2>
+      <p class="lead" data-reveal>Shared rooms for four to six, ocean doubles with a balcony and two sea view suites. Hot showers, fast wifi, board racks and a wetsuit rinse at the door.</p>
+      <div class="features" data-stagger>
+        <div class="feature"><p class="feature__num">01</p><h3 class="feature__title">Rooftop terrace</h3><p class="muted">Yoga at seven, mint tea at six, stars after that.</p></div>
+        <div class="feature"><p class="feature__num">02</p><h3 class="feature__title">Home cooking</h3><p class="muted">Breakfast, dinner and Thursday's famous tagine lunch.</p></div>
+        <div class="feature"><p class="feature__num">03</p><h3 class="feature__title">Board quiver</h3><p class="muted">Forty boards from 9'0" foamies to 5'10" fish.</p></div>
+        <div class="feature"><p class="feature__num">04</p><h3 class="feature__title">Airport pick up</h3><p class="muted">Agadir airport to the house in about forty minutes.</p></div>
+      </div>
+    </div>
+    <div class="split-2__media mask-reveal">{{img day-yoga|Morning yoga on the rooftop terrace|(min-width: 1024px) 640px, 100vw||data-parallax="0.85"}}</div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="week-title">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(03) The week</p>
+        <h2 class="h2" id="week-title" data-split>Saturday to Saturday.</h2>
+      </div>
+      <p class="lead sec-head__aside" data-reveal>A rhythm that leaves room for the swell to change the plan, which it will.</p>
+    </div>
+    <ol class="steps" data-stagger>
+      <li class="step"><span class="step__icon">{{icon map-pin}}</span><h3 class="feature__title">Saturday</h3><p class="muted">Airport pick up, welcome dinner, board fitting and a walk to the point.</p><p class="small accent step__time">Arrive</p></li>
+      <li class="step"><span class="step__icon">{{icon water-wave}}</span><h3 class="feature__title">Sunday to Wednesday</h3><p class="muted">Two sessions a day, yoga each morning, a free afternoon for the souk or a hammam.</p><p class="small accent step__time">Surf</p></li>
+      <li class="step"><span class="step__icon">{{icon clock}}</span><h3 class="feature__title">Thursday</h3><p class="muted">Video review over tagine lunch, then the session where it all clicks.</p><p class="small accent step__time">Review</p></li>
+      <li class="step"><span class="step__icon">{{icon check}}</span><h3 class="feature__title">Friday and Saturday</h3><p class="muted">Sunset session, farewell dinner on the roof, and a slow breakfast before you go.</p><p class="small accent step__time">Depart</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--flush-top" aria-labelledby="packages-title">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <p class="eyebrow" data-reveal>(04) Packages</p>
+        <h2 class="h2" id="packages-title" data-split>Choose your room.</h2>
+      </div>
+      <div class="seg" data-price-toggle="plans" role="group" aria-label="Pricing type" data-reveal>
+        <span class="seg__pill" aria-hidden="true"></span>
+        <button class="seg__btn" type="button" aria-pressed="false" data-mode="lessons">Lessons only</button>
+        <button class="seg__btn" type="button" aria-pressed="true" data-mode="stay">Surf + stay</button>
+      </div>
+    </div>
+    {{> plans}}
+  </div>
+</section>
+{{> cta}}
