@@ -54,20 +54,31 @@
 
 <section class="section section--flush-top" aria-labelledby="lessons-title">
   <div class="container">
-    <div class="sec-head">
+    <div class="sec-head" data-track>
       <div class="sec-head__title">
         <p class="eyebrow" data-reveal>(02) Lessons</p>
         <h2 class="h2" id="lessons-title" data-split>Pick your level.<br> We pick the wave.</h2>
       </div>
-      <div class="seg" data-filter-group="course-grid" role="group" aria-label="Filter lessons by level" data-reveal>
-        <span class="seg__pill" aria-hidden="true"></span>
-        <button class="seg__btn" type="button" aria-pressed="true" data-filter="all">All levels</button>
-        <button class="seg__btn" type="button" aria-pressed="false" data-filter="beginner">Beginner</button>
-        <button class="seg__btn" type="button" aria-pressed="false" data-filter="intermediate">Intermediate</button>
-        <button class="seg__btn" type="button" aria-pressed="false" data-filter="advanced">Advanced</button>
+      <div class="sec-head__side">
+        <div class="seg" data-filter-group="course-grid" role="group" aria-label="Filter lessons by level" data-reveal>
+          <span class="seg__pill" aria-hidden="true"></span>
+          <button class="seg__btn" type="button" aria-pressed="true" data-filter="all">All levels</button>
+          <button class="seg__btn" type="button" aria-pressed="false" data-filter="beginner">Beginner</button>
+          <button class="seg__btn" type="button" aria-pressed="false" data-filter="intermediate">Intermediate</button>
+          <button class="seg__btn" type="button" aria-pressed="false" data-filter="advanced">Advanced</button>
+        </div>
+        <div class="track-ctrl" data-reveal>
+          <p class="small muted" data-count-label="range" aria-live="polite">01 / 08</p>
+          <button class="dot-btn dot-btn--lg dot-btn--outline" type="button" data-prev aria-label="Previous lesson">{{icon arrow-left}}</button>
+          <button class="dot-btn dot-btn--lg" type="button" data-next aria-label="Next lesson">{{icon arrow-right}}</button>
+        </div>
       </div>
     </div>
-    {{> courses}}
+    <div class="track-wrap track-wrap--cards">
+      <div class="track track--cards" id="course-grid" tabindex="0" role="group" aria-label="Surf lessons" data-stagger>
+        {{> courses}}
+      </div>
+    </div>
   </div>
 </section>
 
@@ -113,14 +124,25 @@
 
 <section class="section section--white" aria-labelledby="coaches-title">
   <div class="container">
-    <div class="sec-head">
+    <div class="sec-head" data-track>
       <div class="sec-head__title">
         <p class="eyebrow" data-reveal>(05) Coaches</p>
-        <h2 class="h2" id="coaches-title" data-split>Three coaches.<br> One rule: you stand up.</h2>
+        <h2 class="h2" id="coaches-title" data-split>Eight coaches.<br> One rule: you stand up.</h2>
       </div>
-      <p class="lead sec-head__aside" data-reveal>Locals, lifeguards and patient teachers. Ask Youssef about the 2014 swell.</p>
+      <div class="sec-head__side">
+        <p class="lead sec-head__aside" data-reveal>Locals, lifeguards and patient teachers. Ask Youssef about the 2014 swell.</p>
+        <div class="track-ctrl" data-reveal>
+          <p class="small muted" data-count-label="range" aria-live="polite">01 / 08</p>
+          <button class="dot-btn dot-btn--lg dot-btn--outline" type="button" data-prev aria-label="Previous coach">{{icon arrow-left}}</button>
+          <button class="dot-btn dot-btn--lg" type="button" data-next aria-label="Next coach">{{icon arrow-right}}</button>
+        </div>
+      </div>
     </div>
-    {{> coachcards}}
+    <div class="track-wrap track-wrap--cards">
+      <div class="track track--cards" tabindex="0" role="group" aria-label="Coaches" data-stagger>
+        {{> coachcards}}
+      </div>
+    </div>
   </div>
 </section>
 
@@ -143,20 +165,34 @@
 
 <section class="section section--white" aria-labelledby="reviews-title">
   <div class="container">
-    <div class="sec-head">
+    <div class="sec-head" data-track>
       <div class="sec-head__title">
         <p class="eyebrow" data-reveal>(07) Reviews</p>
         <h2 class="h2" id="reviews-title" data-split>“I stood up on day two.<br> I cried a little.”</h2>
       </div>
-      <div class="score" data-reveal>
-        <p class="score__value" data-count="4.9">4.9</p>
-        <div><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><p class="small muted">1,260 reviews on Google</p></div>
+      <div class="sec-head__side">
+        <div class="score" data-reveal>
+          <p class="score__value" data-count="4.9">4.9</p>
+          <div><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><p class="small muted">1,260 reviews on Google</p></div>
+        </div>
+        <div class="track-ctrl" data-reveal>
+          <p class="small muted" data-count-label="range" aria-live="polite">01 / 08</p>
+          <button class="dot-btn dot-btn--lg dot-btn--outline" type="button" data-prev aria-label="Previous review">{{icon arrow-left}}</button>
+          <button class="dot-btn dot-btn--lg" type="button" data-next aria-label="Next review">{{icon arrow-right}}</button>
+        </div>
       </div>
     </div>
-    <div class="grid-3" data-stagger>
-      <article class="review"><div class="review__text"><p class="review__quote">Booked one lesson, stayed nine days.</p><p class="muted">Salma read my fear before I did. By Friday I was catching green waves at Crocodile Beach on my own.</p></div><div class="author"><span class="mono" aria-hidden="true">HL</span><p class="author__meta"><b>Hanna Lindqvist</b><span class="small muted">Stockholm · Ocean double, Oct 2026</span></p></div></article>
-      <article class="review"><div class="review__text"><p class="review__quote">The video Thursdays are gold.</p><p class="muted">Ilyas showed me one thing about my back foot and my turns changed in a single session.</p></div><div class="author"><span class="mono" aria-hidden="true">TR</span><p class="author__meta"><b>Tomás Rivera</b><span class="small muted">Lisbon · Point Week, Nov 2026</span></p></div></article>
-      <article class="review"><div class="review__text"><p class="review__quote">Best tagine of my life, honestly.</p><p class="muted">Great coaching, but Fatima’s Thursday lunch is the reason I am booking again in March.</p></div><div class="author"><span class="mono" aria-hidden="true">AO</span><p class="author__meta"><b>Amara Okafor</b><span class="small muted">Lagos · Shared room, Sep 2026</span></p></div></article>
+    <div class="track-wrap track-wrap--cards">
+      <div class="track track--cards" tabindex="0" role="group" aria-label="Guest reviews" data-stagger>
+        <article class="review"><div class="review__text"><p class="review__quote">Booked one lesson, stayed nine days.</p><p class="muted">Salma read my fear before I did. By Friday I was catching green waves at Crocodile Beach on my own.</p></div><div class="author"><span class="mono" aria-hidden="true">HL</span><p class="author__meta"><b>Hanna Lindqvist</b><span class="small muted">Stockholm · Ocean double, Oct 2026</span></p></div></article>
+        <article class="review"><div class="review__text"><p class="review__quote">The video Thursdays are gold.</p><p class="muted">Ilyas showed me one thing about my back foot and my turns changed in a single session.</p></div><div class="author"><span class="mono" aria-hidden="true">TR</span><p class="author__meta"><b>Tomás Rivera</b><span class="small muted">Lisbon · Point Week, Nov 2026</span></p></div></article>
+        <article class="review"><div class="review__text"><p class="review__quote">Best tagine of my life, honestly.</p><p class="muted">Great coaching, but Fatima’s Thursday lunch is the reason I am booking again in March.</p></div><div class="author"><span class="mono" aria-hidden="true">AO</span><p class="author__meta"><b>Amara Okafor</b><span class="small muted">Lagos · Shared room, Sep 2026</span></p></div></article>
+        <article class="review"><div class="review__text"><p class="review__quote">Nobody laughed. Everybody cheered.</p><p class="muted">Brahim gave me a long board and all the time in the world. I am 61 and I stood up on Tuesday.</p></div><div class="author"><span class="mono" aria-hidden="true">PV</span><p class="author__meta"><b>Pieter Vermeulen</b><span class="small muted">Ghent · Slow Swell, Nov 2026</span></p></div></article>
+        <article class="review"><div class="review__text"><p class="review__quote">My kids now speak only in tides.</p><p class="muted">Adam had both of them riding to the sand by Wednesday. They correct my pop up at breakfast.</p></div><div class="author"><span class="mono" aria-hidden="true">CD</span><p class="author__meta"><b>Claire Dubois</b><span class="small muted">Lyon · Little Tide, Oct 2026</span></p></div></article>
+        <article class="review"><div class="review__text"><p class="review__quote">I finally sit where the waves are.</p><p class="muted">Nadia taught me to read the peak and hold my place. The line-up feels like mine now.</p></div><div class="author"><span class="mono" aria-hidden="true">YB</span><p class="author__meta"><b>Yasmin Berrada</b><span class="small muted">Casablanca · Women’s Line-Up, Sep 2026</span></p></div></article>
+        <article class="review"><div class="review__text"><p class="review__quote">Two seconds inside. Still smiling.</p><p class="muted">Hamza said go, so I went. It was small and quick, and I would not swap it for anything.</p></div><div class="author"><span class="mono" aria-hidden="true">JM</span><p class="author__meta"><b>Jonas Meier</b><span class="small muted">Hamburg · First Barrel, Nov 2026</span></p></div></article>
+        <article class="review"><div class="review__text"><p class="review__quote">Twice the waves, half the noodle arms.</p><p class="muted">Lina changed my stroke in the first hour. By the end of the week I was out-paddling my brother.</p></div><div class="author"><span class="mono" aria-hidden="true">GO</span><p class="author__meta"><b>Grace O’Connor</b><span class="small muted">Galway · Paddle Power, Oct 2026</span></p></div></article>
+      </div>
     </div>
   </div>
 </section>

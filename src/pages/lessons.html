@@ -18,7 +18,7 @@
     <div class="sec-head">
       <div class="sec-head__title">
         <p class="eyebrow" data-reveal>(01) Courses</p>
-        <h2 class="h2" id="courses-title" data-split>Three courses, one progression.</h2>
+        <h2 class="h2" id="courses-title" data-split>Eight courses, one progression.</h2>
       </div>
       <div class="seg" data-filter-group="course-grid" role="group" aria-label="Filter lessons by level" data-reveal>
         <span class="seg__pill" aria-hidden="true"></span>
@@ -28,7 +28,15 @@
         <button class="seg__btn" type="button" aria-pressed="false" data-filter="advanced">Advanced</button>
       </div>
     </div>
-    {{> courses}}
+    <div class="grid-3" id="course-grid" data-stagger>
+      {{> courses}}
+      <a class="course course--help card-link" data-level="all" href="/book">
+        <span class="step__icon">{{icon water-wave}}</span>
+        <h3 class="h3">Not sure where you fit?</h3>
+        <p>Tell us what you have surfed so far and when you arrive. A coach will suggest the right lesson and the right beach.</p>
+        <span class="course__more">Ask a coach <span class="dot-btn">{{icon arrow-up-right}}</span></span>
+      </a>
+    </div>
   </div>
 </section>
 

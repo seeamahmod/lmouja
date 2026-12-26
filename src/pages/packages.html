@@ -51,14 +51,25 @@
 
 <section class="section" aria-labelledby="single-title">
   <div class="container">
-    <div class="sec-head">
+    <div class="sec-head" data-track>
       <div class="sec-head__title">
         <p class="eyebrow" data-reveal>(02) Single lessons</p>
         <h2 class="h2" id="single-title" data-split>Just here for a session?</h2>
       </div>
-      {{btn /lessons|All lessons|btn--light}}
+      <div class="sec-head__side">
+        {{btn /lessons|All lessons|btn--light}}
+        <div class="track-ctrl" data-reveal>
+          <p class="small muted" data-count-label="range" aria-live="polite">01 / 08</p>
+          <button class="dot-btn dot-btn--lg dot-btn--outline" type="button" data-prev aria-label="Previous lesson">{{icon arrow-left}}</button>
+          <button class="dot-btn dot-btn--lg" type="button" data-next aria-label="Next lesson">{{icon arrow-right}}</button>
+        </div>
+      </div>
     </div>
-    {{> courses}}
+    <div class="track-wrap track-wrap--cards">
+      <div class="track track--cards" tabindex="0" role="group" aria-label="Single lessons" data-stagger>
+        {{> courses}}
+      </div>
+    </div>
   </div>
 </section>
 

@@ -153,7 +153,7 @@
         const r = img.parentElement.getBoundingClientRect();
         if (r.bottom < 0 || r.top > h) return;
         const p = Math.min(1, Math.max(0, 1 - (r.top + r.height / 2) / (h + r.height / 2)));
-        img.style.setProperty('--s', (1.18 - 0.18 * p).toFixed(4));
+        img.style.setProperty('--s', (1.08 - 0.08 * p).toFixed(4));
       });
     }
     onNavScroll();
@@ -190,6 +190,7 @@
         if (show && card.hidden) { card.hidden = false; card.animate([{ opacity: 0, transform: 'translateY(20px)' }, { opacity: 1, transform: 'none' }], { duration: 600, easing: 'cubic-bezier(.22,1,.36,1)' }); }
         else if (!show) card.hidden = true;
       });
+      grid.dispatchEvent(new Event('railreset'));
     }));
   });
 
@@ -227,12 +228,21 @@
     const next = $('[data-next]', wrap);
     const count = $('[data-count-label]', wrap);
     if (!track) return;
-    const items = Array.from(track.children);
-    const step = () => items[0].getBoundingClientRect().width + 20;
+    const cards = Array.from(track.children);
+    const shown = () => cards.filter((c) => !c.hidden);
+    const step = () => shown()[0].getBoundingClientRect().width + 20;
     const idx = () => Math.round(track.scrollLeft / step());
     const sync = () => {
-      const i = Math.min(items.length - 1, idx());
-      if (count) count.textContent = `${String(i + 1).padStart(2, '0')} / ${String(items.length).padStart(2, '0')}`;
+      const total = shown().length;
+      const i = Math.min(total - 1, idx());
+      const pad = (n) => String(n).padStart(2, '0');
+      if (count) {
+        // Card rails show several cards at once, so they count a range: 01–03 / 08
+        const fit = count.dataset.countLabel === 'range' ? Math.max(1, Math.floor((track.clientWidth + 21) / step())) : 1;
+        const last = Math.min(total, i + fit);
+        const label = `${pad(i + 1)}${last > i + 1 ? `–${pad(last)}` : ''} / ${pad(total)}`;
+        if (count.textContent !== label) count.textContent = label;
+      }
       if (prev) prev.disabled = track.scrollLeft < 4;
       if (next) next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
       requestUpdate();
@@ -241,6 +251,8 @@
     next && next.addEventListener('click', () => track.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' }));
     track.addEventListener('scroll', sync, { passive: true });
     window.addEventListener('resize', sync);
+    track.addEventListener('railreset', () => { track.scrollLeft = 0; sync(); });
+    track.addEventListener('dragstart', (e) => e.preventDefault());
     sync();
     // drag to scroll (mouse)
     let down = false, sx = 0, sl = 0, moved = false;

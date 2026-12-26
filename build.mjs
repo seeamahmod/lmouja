@@ -21,8 +21,10 @@ const icon = (name, cls = '') => `<svg class="icon${cls ? ' ' + cls : ''}" aria-
 const IMG = {
   'hero-wave': [1536, 864], 'hero-surfer': [1536, 1024], 'hero-card': [1792, 768],
   'lesson-first-waves': [1280, 960], 'lesson-green-water': [1280, 960], 'lesson-point-week': [1280, 960],
+  'lesson-little-tide': [1280, 960], 'lesson-line-up': [1280, 960], 'lesson-slow-swell': [1280, 960], 'lesson-paddle-power': [1280, 960], 'lesson-first-barrel': [1280, 960],
   'why-coach': [960, 1280], 'day-yoga': [1280, 960], 'day-morning': [1280, 960], 'day-tagine': [1280, 960], 'day-sunset': [1280, 960],
-  'coach-youssef': [960, 1280], 'coach-salma': [960, 1280], 'coach-ilyas': [960, 1280], 'cta-sunset': [1792, 768],
+  'coach-youssef': [960, 1280], 'coach-salma': [960, 1280], 'coach-ilyas': [960, 1280],
+  'coach-nadia': [960, 1280], 'coach-adam': [960, 1280], 'coach-hamza': [960, 1280], 'coach-brahim': [960, 1280], 'coach-lina': [960, 1280], 'cta-sunset': [1792, 768],
 };
 
 function macros(html) {
